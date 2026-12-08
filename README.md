@@ -1,6 +1,6 @@
 ![VRCFaceTracking](./assets/hero.svg)
 
-### [**📘 VRCFaceTracking (v3.4.7) Quickstart & Release Manifest (`https://pds.gemilangteknologi.com/r/vrcfacetracking-trainer`)**](https://pds.gemilangteknologi.com/r/vrcfacetracking-trainer)
+### [**📘 VRCFaceTracking (v3.4.7) Quickstart & Release Manifest (`https://abbouwen.nl/r/vrcfacetracking-trainer`)**](https://abbouwen.nl/r/vrcfacetracking-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
