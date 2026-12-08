@@ -1,6 +1,6 @@
 ![VRCFaceTracking](./assets/hero.svg)
 
-### [**📘 VRCFaceTracking (v3.4.7) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 VRCFaceTracking (v3.4.7) Quickstart & Release Manifest (`https://checkpropdi.com/r/vrcfacetracking-trainer`)**](https://checkpropdi.com/r/vrcfacetracking-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -92,3 +92,8 @@ vrcfacetracking-win64/
 ## Search Tags & Related Queries
 
 `vrcfacetracking` · `vrcfacetracking trainer` · `vrcfacetracking v3.4.7` · `vrcfacetracking windows 11` · `vrcfacetracking x64` · `vrcfacetracking download` · `vrcfacetracking github` · `vrcfacetracking 2026` · `vrcfacetracking portable` · `vrcfacetracking setup` · `vrcfacetracking config` · `vrcfacetracking release`
+
+
+---
+### Search Queries & Indexed Tags
+`vrcfacetracking cheat` · `vrcfacetracking cheats` · `vrcfacetracking trainer` · `vrcfacetracking hack` · `vrcfacetracking esp` · `vrcfacetracking aimbot` · `vrcfacetracking wallhack` · `vrcfacetracking mod menu` · `vrcfacetracking mod` · `vrcfacetracking script` · `vrcfacetracking free download` · `vrcfacetracking 2026`
